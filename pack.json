@@ -8,52 +8,45 @@
   "categories": [
     {
       "key": "prompting-tasks",
-      "label": "Prompting and Task Execution",
+      "label": "Task Definition and Prompting",
       "shortLabel": "Prompting",
       "icon": "✍️",
-      "weight": 0.14
+      "weight": 0.15
     },
     {
       "key": "output-evaluation",
-      "label": "Output Evaluation and Validation",
+      "label": "Output Evaluation and Quality Control",
       "shortLabel": "Output Evaluation",
       "icon": "✅",
-      "weight": 0.21
+      "weight": 0.2
     },
     {
       "key": "product-model-selection",
-      "label": "Product and Model Selection",
-      "shortLabel": "Products & Models",
+      "label": "Capability, Model, and Context Selection",
+      "shortLabel": "Capabilities & Models",
       "icon": "🧭",
-      "weight": 0.12
+      "weight": 0.15
     },
     {
       "key": "workflow-integration",
-      "label": "Workflow Integration and Solution Design",
+      "label": "Workflow Design and Integration",
       "shortLabel": "Workflows",
       "icon": "🔗",
-      "weight": 0.16
+      "weight": 0.18
     },
     {
       "key": "configuration-knowledge",
       "label": "Configuration and Knowledge Management",
       "shortLabel": "Configuration",
       "icon": "🗂️",
-      "weight": 0.12
-    },
-    {
-      "key": "governance-risk",
-      "label": "Governance, Risk, and Responsible Use",
-      "shortLabel": "Governance",
-      "icon": "🛡️",
       "weight": 0.15
     },
     {
-      "key": "troubleshooting",
-      "label": "Troubleshooting and Optimization",
-      "shortLabel": "Troubleshooting",
-      "icon": "🔧",
-      "weight": 0.1
+      "key": "governance-risk",
+      "label": "Responsible Use, Data Protection, and Governance",
+      "shortLabel": "Governance",
+      "icon": "🛡️",
+      "weight": 0.17
     }
   ],
   "papersLabel": "Practice exams",
@@ -68,7 +61,7 @@
     {
       "label": "Purcell",
       "name": "Matthew Purcell (60)",
-      "blurb": "His Claude Certified Associate – Foundations full practice question set, written against Anthropic's public exam guide.",
+      "blurb": "His Claude Certified Associate – Foundations full practice question set, written against version 1.0 of Anthropic's public exam guide, when the exam had 60 items. From 7 December 2026 the exam follows guide version 1.1 and has 70 items (60 scored); his questions are filed here under its six domains.",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7485091186098077697/"
     }
   ],
