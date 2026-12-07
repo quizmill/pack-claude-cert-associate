@@ -1845,7 +1845,7 @@
     "reviewStatus": "draft"
   },
   {
-    "categoryKey": "troubleshooting",
+    "categoryKey": "prompting-tasks",
     "paperId": "purcell-ccao-f",
     "difficulty": 3,
     "id": "ccao-f-purcell-7-1",
@@ -1878,7 +1878,7 @@
     "reviewStatus": "draft"
   },
   {
-    "categoryKey": "troubleshooting",
+    "categoryKey": "prompting-tasks",
     "paperId": "purcell-ccao-f",
     "difficulty": 3,
     "id": "ccao-f-purcell-7-2",
@@ -1911,7 +1911,7 @@
     "reviewStatus": "draft"
   },
   {
-    "categoryKey": "troubleshooting",
+    "categoryKey": "configuration-knowledge",
     "paperId": "purcell-ccao-f",
     "difficulty": 3,
     "id": "ccao-f-purcell-7-3",
@@ -1944,7 +1944,7 @@
     "reviewStatus": "draft"
   },
   {
-    "categoryKey": "troubleshooting",
+    "categoryKey": "product-model-selection",
     "paperId": "purcell-ccao-f",
     "difficulty": 3,
     "id": "ccao-f-purcell-7-4",
@@ -1977,7 +1977,7 @@
     "reviewStatus": "draft"
   },
   {
-    "categoryKey": "troubleshooting",
+    "categoryKey": "configuration-knowledge",
     "paperId": "purcell-ccao-f",
     "difficulty": 3,
     "id": "ccao-f-purcell-7-5",
@@ -2010,7 +2010,7 @@
     "reviewStatus": "draft"
   },
   {
-    "categoryKey": "troubleshooting",
+    "categoryKey": "prompting-tasks",
     "paperId": "purcell-ccao-f",
     "difficulty": 3,
     "id": "ccao-f-purcell-7-6",
